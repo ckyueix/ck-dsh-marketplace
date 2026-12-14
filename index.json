@@ -21,7 +21,7 @@
       },
       "author": "ckyueix",
       "dist-tags": {
-        "latest": "0.1.9"
+        "latest": "0.1.10"
       },
       "versions": [
         {
@@ -123,73 +123,15 @@
           "engines": {
             "dsh": ">=0.2.1-rc.2 <0.2.3-0"
           }
-        }
-      ]
-    },
-    {
-      "name": "@ckyueix/text-model-vision",
-      "title": {
-        "en": "Text Model Vision",
-        "zh": "文本模型看图"
-      },
-      "description": {
-        "en": "Use images with your original text-only models. Auto-selects a vision route, preferring the one on the provider you already selected; manual override and guided setup in plugin settings.",
-        "zh": "纯文本模型直接选择原模型即可看图；自动选用视觉路由并优先跟随当前所选 Provider 的路由，插件设置页可手动覆盖或按引导配置。"
-      },
-      "author": "ckyueix",
-      "homepage": "https://www.npmjs.com/package/@ckyueix/text-model-vision",
-      "dist-tags": {
-        "latest": "0.2.3"
-      },
-      "versions": [
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1792804909,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": "0.2.1-rc.2"
-          }
         },
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1792842733,
+          "version": "0.1.10",
+          "publishTimestamp": 1797217087,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": "0.2.1-rc.3"
-          }
-        },
-        {
-          "version": "0.2.1",
-          "publishTimestamp": 1792852249,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.3.0-0"
-          }
-        },
-        {
-          "version": "0.2.2",
-          "publishTimestamp": 1792890047,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.3.0-0"
-          }
-        },
-        {
-          "version": "0.2.3",
-          "publishTimestamp": 1793668205,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
           }
         }
       ]
@@ -206,7 +148,7 @@
       },
       "author": "ckyueix",
       "dist-tags": {
-        "latest": "0.1.12"
+        "latest": "0.1.13"
       },
       "versions": [
         {
@@ -307,6 +249,16 @@
           },
           "engines": {
             "dsh": ">=0.2.1-rc.2 <0.2.3-0"
+          }
+        },
+        {
+          "version": "0.1.13",
+          "publishTimestamp": 1797217090,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
           }
         }
       ]
