@@ -262,6 +262,33 @@
           }
         }
       ]
+    },
+    {
+      "name": "@ckyueix/model-picker",
+      "title": {
+        "en": "Model Picker",
+        "zh": "模型选择器"
+      },
+      "description": {
+        "en": "Compact single-screen model picker for DeepSeek Harness with multi-account merging, favorites, reasoning effort bar, and optional live usage badges.",
+        "zh": "DeepSeek Harness 紧凑一屏模型选择器，支持多账号合并、常用收藏、推理档位切换与可选实时用量旁显。"
+      },
+      "author": "ckyueix",
+      "dist-tags": {
+        "latest": "0.1.0"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797473479,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
     }
   ]
 }
